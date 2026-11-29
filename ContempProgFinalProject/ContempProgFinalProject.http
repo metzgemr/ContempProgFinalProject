@@ -1,0 +1,6 @@
+@ContempProgFinalProject_HostAddress = http://localhost:5192
+
+GET {{ContempProgFinalProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
