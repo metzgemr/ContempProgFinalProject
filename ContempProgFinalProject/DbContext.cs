@@ -103,26 +103,26 @@ public class AppDbContext : DbContext
             new FavoriteBreakfast
             {
                 Id = 1,
-                Name = "#",
-                Description = "#",
-                MainIngredient = "#",
-                Rating = "#"
+                Name = "Fatima Kasim",
+                Description = "A classic sweet and savory breakfast combination.",
+                MainIngredient = "Chicken and Waffles",
+                Rating = "5"
             },
             new FavoriteBreakfast
             {
                 Id = 2,
-                Name = "#",
-                Description = "#",
-                MainIngredient = "#",
-                Rating = "#"
+                Name = "Mary Metzger",
+                Description = "A warm and customizable breakfast favorite.",
+                MainIngredient = "Pancakes",
+                Rating = "5"
             },
             new FavoriteBreakfast
             {
                 Id = 3,
-                Name = "#",
-                Description = "#",
-                MainIngredient = "#",
-                Rating = "#"
+                Name = "Ava Beatty",
+                Description = "A light breakfast that can be served with sweet toppings.",
+                MainIngredient = "Crepes",
+                Rating = "5"
             }
         );
     }
