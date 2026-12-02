@@ -8,14 +8,11 @@ public class AppDbContext : DbContext
     {
     }
 
-    // Database tables
-    // Database tables
     public DbSet<TeamMember> TeamMembers => Set<TeamMember>();
     public DbSet<Book> Books => Set<Book>();
     public DbSet<Song> Songs => Set<Song>();
     public DbSet<FavoriteBreakfast> FavoriteBreakfasts => Set<FavoriteBreakfast>();
 
-    // Seed data
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);
@@ -73,56 +70,58 @@ public class AppDbContext : DbContext
                 PublishedYear = "1945"
             }
         );
+
         modelBuilder.Entity<Song>().HasData(
             new Song
             {
                 Id = 1,
-                Title = "#",
-                Artist = "#",
-                Genre = "#",
-                Album = "#"
+                Title = "KANTE",
+                Artist = "Davido",
+                Genre = "Afropop",
+                Album = "Timeless"
             },
             new Song
             {
                 Id = 2,
-                Title = "#",
-                Artist = "#",
-                Genre = "#",
-                Album = "#"
+                Title = "Sure Of",
+                Artist = "Caamp",
+                Genre = "Alternative",
+                Album = "Lavender Days"
             },
             new Song
             {
                 Id = 3,
-                Title = "#",
-                Artist = "#",
-                Genre = "#",
-                Album = "#"
+                Title = "Drops of Jupiter",
+                Artist = "Train",
+                Genre = "Pop Rock",
+                Album = "Drops of Jupiter"
             }
         );
+
         modelBuilder.Entity<FavoriteBreakfast>().HasData(
             new FavoriteBreakfast
             {
                 Id = 1,
-                Name = "#",
-                Description = "#",
-                MainIngredient = "#",
-                Rating = "#"
+                Name = "Fatima Kasim",
+                Description = "A classic sweet and savory breakfast combination.",
+                MainIngredient = "Chicken and Waffles",
+                Rating = "5"
             },
             new FavoriteBreakfast
             {
                 Id = 2,
-                Name = "#",
-                Description = "#",
-                MainIngredient = "#",
-                Rating = "#"
+                Name = "Mary Metzger",
+                Description = "A warm and customizable breakfast favorite.",
+                MainIngredient = "Pancakes",
+                Rating = "5"
             },
             new FavoriteBreakfast
             {
                 Id = 3,
-                Name = "#",
-                Description = "#",
-                MainIngredient = "#",
-                Rating = "#"
+                Name = "Ava Beatty",
+                Description = "A light breakfast that can be served with sweet toppings.",
+                MainIngredient = "Crepes",
+                Rating = "5"
             }
         );
     }

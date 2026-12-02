@@ -108,26 +108,26 @@ namespace ContempProgFinalProject.Migrations
                         new
                         {
                             Id = 1,
-                            Description = "#",
-                            MainIngredient = "#",
-                            Name = "#",
-                            Rating = "#"
+                            Description = "A classic sweet and savory breakfast combination.",
+                            MainIngredient = "Chicken and Waffles",
+                            Name = "Fatima Kasim",
+                            Rating = "5"
                         },
                         new
                         {
                             Id = 2,
-                            Description = "#",
-                            MainIngredient = "#",
-                            Name = "#",
-                            Rating = "#"
+                            Description = "A warm and customizable breakfast favorite.",
+                            MainIngredient = "Pancakes",
+                            Name = "Mary Metzger",
+                            Rating = "5"
                         },
                         new
                         {
                             Id = 3,
-                            Description = "#",
-                            MainIngredient = "#",
-                            Name = "#",
-                            Rating = "#"
+                            Description = "A light breakfast that can be served with sweet toppings.",
+                            MainIngredient = "Crepes",
+                            Name = "Ava Beatty",
+                            Rating = "5"
                         });
                 });
 
