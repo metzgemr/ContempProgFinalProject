@@ -12,9 +12,6 @@ public class TeamMembersController : ControllerBase
         _context = context;
     }
 
-    // GET: TeamMembers
-    // Returns the first five team members.
-
     [HttpGet]
     public async Task<ActionResult<IEnumerable<TeamMember>>> GetTeamMembers(
         [FromQuery] int? id)
@@ -37,8 +34,6 @@ public class TeamMembersController : ControllerBase
         return Ok(new List<TeamMember> { member });
     }
 
-    // GET: TeamMembers
-
     [HttpGet("{id:int}")]
     public async Task<ActionResult<TeamMember>> GetTeamMemberById(int id)
     {
@@ -51,8 +46,6 @@ public class TeamMembersController : ControllerBase
 
         return Ok(member);
     }
-
-    // POST: TeamMembers
 
     [HttpPost]
     public async Task<ActionResult<TeamMember>> CreateTeamMember(
@@ -68,8 +61,6 @@ public class TeamMembersController : ControllerBase
             new { id = teamMember.Id },
             teamMember);
     }
-
-    // PUT:TeamMembers
 
     [HttpPut("{id:int}")]
     public async Task<IActionResult> UpdateTeamMember(
@@ -97,8 +88,6 @@ public class TeamMembersController : ControllerBase
 
         return NoContent();
     }
-
-    // DELETE: TeamMembers
 
     [HttpDelete("{id:int}")]
     public async Task<IActionResult> DeleteTeamMember(int id)

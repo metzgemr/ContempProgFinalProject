@@ -12,9 +12,6 @@ public class BooksController : ControllerBase
         _context = context;
     }
 
-    // GET: Books
-    // Returns the first five books.
-
     [HttpGet]
     public async Task<ActionResult<IEnumerable<Book>>> GetBooks(
         [FromQuery] int? id)
@@ -37,8 +34,6 @@ public class BooksController : ControllerBase
         return Ok(new List<Book> { book });
     }
 
-    // GET: Books
-
     [HttpGet("{id:int}")]
     public async Task<ActionResult<Book>> GetBookById(int id)
     {
@@ -51,8 +46,6 @@ public class BooksController : ControllerBase
 
         return Ok(book);
     }
-
-    // POST: Books
 
     [HttpPost]
     public async Task<ActionResult<Book>> CreateBook(
@@ -68,8 +61,6 @@ public class BooksController : ControllerBase
             new { id = book.Id },
             book);
     }
-
-    // PUT: Books
 
     [HttpPut("{id:int}")]
     public async Task<IActionResult> UpdateBook(
@@ -97,8 +88,6 @@ public class BooksController : ControllerBase
 
         return NoContent();
     }
-
-    // DELETE: Books
 
     [HttpDelete("{id:int}")]
     public async Task<IActionResult> DeleteBook(int id)
