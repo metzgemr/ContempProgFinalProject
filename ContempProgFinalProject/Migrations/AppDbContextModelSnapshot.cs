@@ -163,26 +163,26 @@ namespace ContempProgFinalProject.Migrations
                         new
                         {
                             Id = 1,
-                            Album = "#",
-                            Artist = "#",
-                            Genre = "#",
-                            Title = "#"
+                            Album = "Timeless",
+                            Artist = "Davido",
+                            Genre = "Afropop",
+                            Title = "KANTE"
                         },
                         new
                         {
                             Id = 2,
-                            Album = "#",
-                            Artist = "#",
-                            Genre = "#",
-                            Title = "#"
+                            Album = "Lavender Days",
+                            Artist = "Caamp",
+                            Genre = "Alternative",
+                            Title = "Sure Of"
                         },
                         new
                         {
                             Id = 3,
-                            Album = "#",
-                            Artist = "#",
-                            Genre = "#",
-                            Title = "#"
+                            Album = "Drops of Jupiter",
+                            Artist = "Train",
+                            Genre = "Pop Rock",
+                            Title = "Drops of Jupiter"
                         });
                 });
 
